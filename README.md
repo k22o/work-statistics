@@ -15,7 +15,7 @@
 - [03-distribution](03-distribution/README.md): 分布
 - [04-estimation](04-estimation/README.md): 推定 (推定量の性質・区間推定・最尤法)
 - [05-statistical-test](05-statistical-test/README.md): 検定 (オッズ比・リスク比を含む)
-- [06-analysis-of-variance](06-analysis-of-variance/README.md): 分散分析・多重比較
+- [06-analysis-of-variance](06-analysis-of-variance/README.md): 分散分析・多重比較・実験計画法
 - [07-regression](07-regression/README.md): 回帰・線形モデル・モデル選択
 - [08-multivariate-analysis](08-multivariate-analysis/README.md): 多変量解析・混合モデル
 - [09-bayesian-statistics](09-bayesian-statistics/README.md): ベイズ統計・乱数生成・MCMC
