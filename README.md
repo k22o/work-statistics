@@ -9,7 +9,7 @@
 
 ## 構成
 
-- [01-descriptive-statistics](01-descriptive-statistics/README.md): 記述統計 (ジニ係数・価格指数)
+- [01-descriptive-statistics](01-descriptive-statistics/README.md): 記述統計 (代表値・散布度・図・ジニ係数・価格指数)
   - [correlation](01-descriptive-statistics/correlation/README.md): 相関
 - [02-probability](02-probability/README.md): 確率の基礎 (特性値・主要定理)
 - [03-distribution](03-distribution/README.md): 分布
