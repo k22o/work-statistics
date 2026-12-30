@@ -24,6 +24,7 @@
 - [11-stochastic-process](11-stochastic-process/README.md): 確率過程 (マルコフ連鎖・ポアソン過程・ブラウン運動)
   - [queueing-theory](11-stochastic-process/queueing-theory/README.md): 待ち行列理論
 - [12-resampling-and-missing-data](12-resampling-and-missing-data/README.md): リサンプリング・欠測値・標本調査
+- [13-causal-inference](13-causal-inference/README.md): 因果推論
 
 ## スクリプトの実行方法
 
