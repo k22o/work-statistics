@@ -11,7 +11,7 @@ def ar_p(params):
     for i in range(len(params), DATA_SIZE):
         for j in range(len(params)):
             data[i] += params[j] * data[i-1-j]
-        data[i] += noise[i-1-j]
+        data[i] += noise[i]
 
     return data
 

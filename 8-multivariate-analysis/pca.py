@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 from sklearn.datasets import load_iris
 from sklearn.decomposition import PCA
 
-# 対応分析を実行する
+# 主成分分析を実行する
 def pca_exec():
 
     iris = load_iris()
@@ -20,13 +20,14 @@ def pca_exec():
     vec = transformer.components_
     print(vec)
     # 固有値
-    print(transformer.singular_values_)
+    eigenvalues = transformer.explained_variance_
+    print(eigenvalues)
     # 寄与率
     print(transformer.explained_variance_ratio_)
     # 主成分負荷量
     loading = np.zeros((2, np.size(vec,1)))
-    loading[0,:] = np.sqrt(transformer.singular_values_[0]) * vec[0,:]
-    loading[1,:] = np.sqrt(transformer.singular_values_[1]) * vec[1,:]
+    loading[0,:] = np.sqrt(eigenvalues[0]) * vec[0,:]
+    loading[1,:] = np.sqrt(eigenvalues[1]) * vec[1,:]
     print(loading)
 
     # 描画

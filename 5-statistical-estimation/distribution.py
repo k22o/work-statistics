@@ -16,8 +16,8 @@ def chi2(k):
     return (x, y)
 
 def fdist(k1, k2):
-    x = np.linspace(-20, 20, 400)
-    y = stats.chi2.pdf(x, k1, k2)
+    x = np.linspace(0.01, 5, 400)
+    y = stats.f.pdf(x, k1, k2)
     return (x, y)
 
 
@@ -38,8 +38,9 @@ if __name__ == "__main__":
     plt.legend()
 
     plt.subplot(2, 2, 3)
-    x, y = fdist(5, 10)
-    plt.plot(x, y)
+    for k1, k2 in [(5, 10), (10, 10), (10, 50)]:
+        x, y = fdist(k1, k2)
+        plt.plot(x, y, label=f"({k1}, {k2})")
     plt.title("F distribution")
     plt.legend()
 

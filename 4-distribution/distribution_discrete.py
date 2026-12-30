@@ -6,7 +6,7 @@ import numpy as np
 
 # 二項分布 n:試行回数, p:確率
 def binomial(n, p):
-    x = np.arange(n)
+    x = np.arange(n + 1) # 成功回数は0からnまで
     y = stats.binom.pmf(x, n, p) #確率分布
     return (x, y)
 

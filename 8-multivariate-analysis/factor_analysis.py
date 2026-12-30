@@ -36,7 +36,7 @@ def print_factor_loading(columns, transformer):
 
     # 共通性と独自性を計算する
     communality = df.loc["factor1"]**2 + df.loc["factor2"]**2
-    df.loc["coomunality"] = communality
+    df.loc["communality"] = communality
     df.loc["unique"] = 1-communality
 
     print(df)

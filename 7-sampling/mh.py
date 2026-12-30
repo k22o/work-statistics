@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt;
 def prior_pdf(x):
     return stats.norm.pdf(x, loc=2, scale=2)
 
-# 尤度として、N(1,1) を考える
+# 尤度として、N(-1,1) を考える
 def likelyhood_pdf(x):
     return stats.norm.pdf(x, loc=-1, scale=1)
 
