@@ -21,7 +21,7 @@
 - [09-bayesian-statistics](09-bayesian-statistics/README.md): ベイズ統計・乱数生成・MCMC
 - [10-time-series](10-time-series/README.md): 時系列モデル
   - [state-space-model](10-time-series/state-space-model/README.md): 状態空間モデル
-- 11-stochastic-process: 確率過程
+- [11-stochastic-process](11-stochastic-process/README.md): 確率過程 (マルコフ連鎖・ポアソン過程・ブラウン運動)
   - [queueing-theory](11-stochastic-process/queueing-theory/README.md): 待ち行列理論
 - [12-resampling-and-missing-data](12-resampling-and-missing-data/README.md): リサンプリング・欠測値・標本調査
 
