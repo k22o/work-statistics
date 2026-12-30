@@ -25,6 +25,7 @@
   - [queueing-theory](11-stochastic-process/queueing-theory/README.md): 待ち行列理論
 - [12-resampling-and-missing-data](12-resampling-and-missing-data/README.md): リサンプリング・欠測値・標本調査
 - [13-causal-inference](13-causal-inference/README.md): 因果推論
+- [14-survival-analysis](14-survival-analysis/README.md): 生存時間解析
 
 ## スクリプトの実行方法
 
