@@ -12,7 +12,7 @@
 - [線形モデル](1-linear-model/README.md)
   - [線形回帰](1-linear-model/regression/README.md)
 - [時系列モデル](2-time-series/README.md)
-- [状態空間モデル](3-%20state-space-model/README.md)
+- [状態空間モデル](3-state-space-model/README.md)
 - 時空間モデル: 時間に加えて、空間的な位置による相関も考慮するモデル
 - 混合モデル: 複数の確率分布の重み付き和で表すモデル
 

@@ -9,14 +9,14 @@ def prior_pdf(x):
     return stats.norm.pdf(x, loc=2, scale=2)
 
 # 尤度として、N(-1,1) を考える
-def likelyhood_pdf(x):
+def likelihood_pdf(x):
     return stats.norm.pdf(x, loc=-1, scale=1)
 
 # 事後分布に比例する関数として、以下を与える
 # 実際の事後分布は、積分結果が1になるように定数がつくが、ここでは無視
 # そのため、「比例する」と表現した
 def target_pdf(x):
-    return prior_pdf(x) * likelyhood_pdf(x)
+    return prior_pdf(x) * likelihood_pdf(x)
 
 # MHの本丸
 class Metropolis():

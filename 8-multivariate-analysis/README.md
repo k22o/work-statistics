@@ -89,7 +89,7 @@ $\Lambda$ は一意に定まらず、因子の軸を回転できる。そこで�
 クロス集計表など (行/列のデータ) の特徴を図示し、項目間の関係を明示する方法。
 データを変換し、普通、2次元での表現、すなわちfactor1とfactor2に落とし込む。
 原点から離れるほど偏りが大きく、関係の強い項目は近くに配置される。
-実装例は[corespondence_analysis.py](corespondence_analysis.py)を参照。
+実装例は[correspondence_analysis.py](correspondence_analysis.py)を参照。
 
 なお、3つ以上の質的変数を扱えるように拡張したものを、多重対応分析 (MCA) と呼ぶ。
 

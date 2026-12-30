@@ -21,7 +21,7 @@
 - [9-model](9-model/README.md): モデリング
   - [1-linear-model](9-model/1-linear-model/README.md): 線形モデル
   - [2-time-series](9-model/2-time-series/README.md): 時系列モデル
-  - [3- state-space-model](9-model/3-%20state-space-model/README.md): 状態空間モデル
+  - [3-state-space-model](9-model/3-state-space-model/README.md): 状態空間モデル
 - [others](others/README.md): その他 (欠測値・情報量基準・交差検証・リサンプリング)
 - [queueing-theory](queueing-theory/README.md): 待ち行列理論
 
@@ -30,6 +30,6 @@
 必要なライブラリをインストールし、各スクリプトを実行する。結果のグラフが画面に表示される。
 
 ```bash
-pip install -r requirement.txt
+pip install -r requirements.txt
 python 1-basic-theorem/central_limit.py
 ```
