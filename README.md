@@ -9,21 +9,21 @@
 
 ## 構成
 
-- [1-basic-theorem](1-basic-theorem/README.md): 特性値・基本定理
-- [2-correlation](2-correlation/README.md): 相関
-- [3-index](3-index/README.md): 指標
-- [4-distribution](4-distribution/README.md): 分布
-- [5-statistical-estimation](5-statistical-estimation/README.md): 推定
-  - [likelihood](5-statistical-estimation/likelihood/README.md): 最尤推定・MAP推定・ベイズ推定
-- [6-statistical-test](6-statistical-test/README.md): 検定
-- [7-sampling](7-sampling/README.md): サンプリング手法
-- [8-multivariate-analysis](8-multivariate-analysis/README.md): 多変量解析
-- [9-model](9-model/README.md): モデリング
-  - [1-linear-model](9-model/1-linear-model/README.md): 線形モデル
-  - [2-time-series](9-model/2-time-series/README.md): 時系列モデル
-  - [3-state-space-model](9-model/3-state-space-model/README.md): 状態空間モデル
-- [others](others/README.md): その他 (欠測値・情報量基準・交差検証・リサンプリング)
-- [queueing-theory](queueing-theory/README.md): 待ち行列理論
+- [01-descriptive-statistics](01-descriptive-statistics/README.md): 記述統計 (ジニ係数・価格指数)
+  - [correlation](01-descriptive-statistics/correlation/README.md): 相関
+- [02-probability](02-probability/README.md): 確率の基礎 (特性値・主要定理)
+- [03-distribution](03-distribution/README.md): 分布
+- [04-estimation](04-estimation/README.md): 推定 (推定量の性質・区間推定・最尤法)
+- [05-statistical-test](05-statistical-test/README.md): 検定 (オッズ比・リスク比を含む)
+- [06-analysis-of-variance](06-analysis-of-variance/README.md): 分散分析・多重比較
+- [07-regression](07-regression/README.md): 回帰・線形モデル・モデル選択
+- [08-multivariate-analysis](08-multivariate-analysis/README.md): 多変量解析・混合モデル
+- [09-bayesian-statistics](09-bayesian-statistics/README.md): ベイズ統計・乱数生成・MCMC
+- [10-time-series](10-time-series/README.md): 時系列モデル
+  - [state-space-model](10-time-series/state-space-model/README.md): 状態空間モデル
+- 11-stochastic-process: 確率過程
+  - [queueing-theory](11-stochastic-process/queueing-theory/README.md): 待ち行列理論
+- [12-resampling-and-missing-data](12-resampling-and-missing-data/README.md): リサンプリング・欠測値・標本調査
 
 ## スクリプトの実行方法
 
@@ -31,5 +31,5 @@
 
 ```bash
 pip install -r requirements.txt
-python 1-basic-theorem/central_limit.py
+python 02-probability/central_limit.py
 ```

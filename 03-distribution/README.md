@@ -41,7 +41,6 @@
 |確率母関数|$G_X(s) = E[s^{X}] = \sum_x s^{x}P(X=x)$| 非負の整数値をとる離散型で用いる |
 |積率母関数|$M_X(\theta) = E[e^{\theta X}] = \int e^{\theta x}f(x)dx$| 存在しない分布もある |
 
-
 ## 離散型
 - 確率変数 $X$
 
@@ -70,7 +69,6 @@ $$ P(X=x) = e^{-\lambda} \frac{\lambda^x}{x!} $$
 - たとえば、単位時間当たりに客が平均 $\lambda$ で来る場合は、人数はpoisson分布で与えられる。
 - 「単位時間内にx人が来る確率」
 - 再生性を有する -> $X + Y \sim Po(\lambda_1 + \lambda_2)$
-
 
 ### 幾何分布 (geometric distribution)
 
@@ -119,7 +117,6 @@ f(x) = \begin{cases}
 $$
 
 - $X \sim U(a, b)$
-
 
 ### 正規分布 (normal distribution)
 
@@ -199,7 +196,11 @@ $$ f(x) = \frac{1}{\pi(1+x^2)} $$
 
 ### カイ二乗分布・t分布・F分布
 
-[統計推定](../5-statistical-estimation/README.md)を参照。
+| 分布 |　表記法  | 定義 | 前提 | 備考 | 
+| ---- | ---- | ---- | ---- | ---- |
+| カイ二乗分布  | $Y \sim \chi^2(k)$ | $$Y = \sum^k_{i=1} Z_i^2$$ | $Z_i \sim N(0, 1)$ が独立 | kを自由度と呼ぶ |
+| t分布 | $t \sim t(k)$ | $$t=\frac{X}{\sqrt{Y/k}}$$ |$X \sim N(0,1)$, $Y\sim \chi^2(k)$ が独立 | $k \rightarrow \infty$ で $N(0,1)$ に一致する |
+| F分布 | $F \sim F(k_1, k_2)$ | $$F=\frac{Y_1/k_1}{Y_2/k_2}$$ |$Y_1 \sim \chi^2(k_1)$, $Y_2 \sim \chi^2(k_2)$ が独立 | $t \sim t(k)$ なら $t^2 \sim F(1, k)$ |
 
 ## 期待値と分散のまとめ
 | 分布 | 期待値 | 分散 |
@@ -234,7 +235,6 @@ $$P(X>a+b|X>b) = P(X>a)$$
 独立な確率変数 $X_1 \sim F_1$, $X_2 \sim F_2$ が同じ種類の分布に従うとする。 $X_1 + X_2$ も同じ種類の分布 $F$ に従うとき、再生性があるという。
 
 たとえば、正規分布 $N(\mu_1, \sigma_1^2)$ と $N(\mu_2, \sigma_2^2)$ を仮定する。これらを足し合わせたデータは、 $N(\mu_1+\mu_2, \sigma_1^2+\sigma_2^2)$ の分布に従う。
-
 
 ### 特性関数の求め方
 以下をRiemann–Stieltjes積分という。
