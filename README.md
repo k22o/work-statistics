@@ -11,7 +11,7 @@
 
 - [01-descriptive-statistics](01-descriptive-statistics/README.md): 記述統計 (代表値・散布度・図・ジニ係数・価格指数)
   - [correlation](01-descriptive-statistics/correlation/README.md): 相関
-- [02-probability](02-probability/README.md): 確率の基礎 (特性値・主要定理)
+- [02-probability](02-probability/README.md): 確率の基礎 (条件付き確率・変数変換・特性値・主要定理)
 - [03-distribution](03-distribution/README.md): 分布
 - [04-estimation](04-estimation/README.md): 推定 (推定量の性質・区間推定・最尤法)
 - [05-statistical-test](05-statistical-test/README.md): 検定 (オッズ比・リスク比を含む)
